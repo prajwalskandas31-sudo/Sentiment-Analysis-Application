@@ -1,0 +1,6 @@
+{
+  "name": "Sentiment Evaluation Suite",
+  "description": "An interactive evaluation suite and analytics dashboard for benchmarking LLM sentiment classifiers on call transcripts, supporting local Ollama models and cloud Gemini models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
